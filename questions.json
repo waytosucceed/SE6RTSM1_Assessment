@@ -1,0 +1,344 @@
+{
+  "heading": "SE6RTSM1_Assessment",
+  "topics": [
+    {
+      "heading": "ASSESSMENT",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "If + means ÷, − means ×, × means +, and ÷ means −, then find the value of:<br>45 + 9 − 3 × 15 ÷ 2",
+    "options": [
+      { "text": "40" },
+      { "text": "36" },
+      { "text": "56" },
+      { "text": "28" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "<br><b>Statements:</b><br>Some architects are photographers.<br>Some photographers are editors.<br><b>Lucas concludes:</b>Some architects are editors.<br><b>Emma concludes:</b>Some photographers are architects.<br>Whose conclusion is correct?",
+    "options": [
+      { "text": "Only Lucas" },
+      { "text": "Only Emma" },
+      { "text": "Both Lucas and Emma" },
+      { "text": "Neither Lucas nor Emma" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "<br><b>Statement:</b><br>Should free public healthcare be discontinued in developing nations?<br><b>Alex’s Argument:</b> Yes. People should take responsibility for their own health expenses.<br><b>Maya’s Argument:</b> No. Free healthcare ensures basic medical access for economically weaker sections.",
+    "options": [
+      { "text": "Only Alex’s argument is strong" },
+      { "text": "Only Maya’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "In a certain code, if BLUE is written as CMVF, how is GREEN written?",
+    "options": [
+      { "text": "HSFGO" },
+      { "text": "HSFEM" },
+      { "text": "HSFFO" },
+      { "text": "HSFEN" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "If K means −, L means ÷, M means +, and D means ×, then find the value of:<br>117 L 3 K 5 M 12 D 8 = ?",
+    "options": [
+      { "text": "150" },
+      { "text": "125" },
+      { "text": "130" },
+      { "text": "145" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "<br><b>Statement:</b><br>Some researchers are authors as well as bloggers.<br><b>Noah concludes:</b> No bloggers are researchers.<br><b>Sophia concludes:</b> No bloggers are authors.<br>If the statement is correct, whose conclusion is right?",
+    "options": [
+      { "text": "Only Noah" },
+      { "text": "Only Sophia" },
+      { "text": "Both Noah and Sophia" },
+      { "text": "Neither Noah nor Sophia" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "If MILK is called WATER, WATER is called JUICE, and JUICE is called TEA, then which one is white in colour?",
+    "options": [
+      { "text": "JUICE" },
+      { "text": "TEA" },
+      { "text": "WATER" },
+      { "text": "MILK" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "<br><b>Statements:</b><br>Some jackets are coats as well as winter wear.<br><b>Mia concludes:</b> Some coats are winter wear.<br><b>Ethan concludes:</b> No winter wear is a jacket.<br>If the statement is correct, whose conclusion is right?",
+    "options": [
+      { "text": "Only Mia" },
+      { "text": "Only Ethan" },
+      { "text": "Both Mia and Ethan" },
+      { "text": "Neither Mia nor Ethan" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Which interchange of signs and numbers makes the equation correct?<br>6 × 4 + 2 = 16",
+    "options": [
+      { "text": "+ and ×, 2 and 4" },
+      { "text": "+ and ×, 4 and 6" },
+      { "text": "+ and ×, 2 and 6" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "In a certain code, EDUCATION is written as NOITACUDE.<br>Which letter will be in the 4th place when HOSPITAL is written in that code?",
+    "options": [
+      { "text": "P" },
+      { "text": "S" },
+      { "text": "O" },
+      { "text": "I" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "<br><b>Statements:</b><br>Should students be allowed to use calculators in all school examinations?<br><b>Ryan’s Argument:</b> Yes. Calculators save time and improve accuracy.<br><b>Nina’s Argument:</b> No. Students must develop strong mental calculation skills.<br><b>Leo’s Argument:</b> Yes. Real-world problem solving always allows tools.<br><b>Ava’s Argument:</b> No. Overdependence may weaken fundamental understanding.",
+    "options": [
+      { "text": "All arguments are strong" },
+      { "text": "Only Ryan’s and Leo’s arguments are strong" },
+      { "text": "Only Nina’s and Ava’s arguments are strong" },
+      { "text": "Only Ryan’s, Nina’s and Ava’s arguments are strong" },
+      { "text": "Only Leo’s argument is strong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which two numbers must be interchanged to make the following correct?<br>18 ÷ 6 + 2 × 14 − 8 = 5",
+    "options": [
+      { "text": "18 and 14" },
+      { "text": "8 and 14" },
+      { "text": "2 and 5" },
+      { "text": "6 and 8" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Select the correct signs to sequentially replace ★ to balance the following equation:<br>(36 ★ 18) ★ 39 = 687",
+    "options": [
+      { "text": "× and +" },
+      { "text": "+ and ×" },
+      { "text": "− and +" },
+      { "text": "÷ and −" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "In a certain code, MARCH = 43.<br>What will APRIL be equal to?",
+    "options": [
+      { "text": "50" },
+      { "text": "52" },
+      { "text": "56" },
+      { "text": "48" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "<br><b>Statements:</b><br>Some professors are consultants.<br>No consultant is a politician.<br><b>Conclusions:</b><br>I. Some professors are not politicians.<br>II. Some politicians are professors.<br>III. Some consultants are professors.<br>IV. All professors are politicians.<br>Which conclusion(s) follow?",
+    "options": [
+      { "text": "Only I" },
+      { "text": "Only I and III" },
+      { "text": "Only III" },
+      { "text": "All follow" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "If − stands for +, + stands for ×, and × stands for −, which of the following is NOT correct?",
+    "options": [
+      { "text": "22 + 7 − 3 × 9 = 148" },
+      { "text": "33 × 5 − 10 + 20 = 228" },
+      { "text": "7 + 28 − 3 × 52 = 127" },
+      { "text": "44 − 9 + 6 × 11 = 87" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "<br><b>Statements:</b><br>Should public libraries be replaced entirely by digital libraries?<br><b>Lucas’s Argument:</b> Yes. Digital libraries save space and resources.<br><b>Olivia’s Argument:</b> No. Public libraries promote reading habits and provide access to those without digital devices.",
+    "options": [
+      { "text": "Only Lucas’s argument is strong" },
+      { "text": "Only Olivia’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "In a certain code language:<br>TRAIN is written as #5@4^<br>FIELD is written as %4*($<br>How is IDEAL written in that code?",
+    "options": [
+      { "text": "4$*@(^" },
+      { "text": "4$*@(" },
+      { "text": "4$@^(" },
+      { "text": "4$@*(" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "<br><b>Statements:</b><br>Should governments impose a strict ban on private vehicles in large cities?<br><b>Daniel’s Argument:</b> Yes. This will significantly reduce air pollution.<br><b>Sophia’s Argument:</b> No. Public transport systems are not sufficient for everyone.",
+    "options": [
+      { "text": "Only Daniel’s argument is strong" },
+      { "text": "Only Sophia’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "In a certain code, 284 means BOOK IS HEAVY and 389 means BAG IS LIGHT.<br>What is the code for BOOK IS LIGHT?",
+    "options": [
+      { "text": "239" },
+      { "text": "289" },
+      { "text": "249" },
+      { "text": "268" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "Which set of signs will balance the equation?<br>24 ★ 6 ★ 12 ★ 16 = 0",
+    "options": [
+      { "text": "÷, +, −" },
+      { "text": "−, ÷, +" },
+      { "text": "−, −, −" },
+      { "text": "÷, +, ÷" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "<br><b>Statements:</b><br>Should social media platforms be completely banned for teenagers?<br><b>Noah’s Argument:</b> Yes. Teenagers waste valuable time on social media.<br><b>Emma’s Argument:</b> No. Social media can be educational and helps teens stay connected.",
+    "options": [
+      { "text": "Only Noah’s argument is strong" },
+      { "text": "Only Emma’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "Which set of operations makes the statement valid?<br>√100 ★ √16 ★ √225 ★ √1",
+    "options": [
+      { "text": "×, =, +" },
+      { "text": "+, =, −" },
+      { "text": "+, =, ×" },
+      { "text": "−, ×, =" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "<br><b>Statements:</b><br>All linguists are scholars.<br>Some scholars are translators.<br><b>Conclusions:</b><br>I. Some linguists are translators.<br>II. Some translators are scholars.<br>III. Some scholars are linguists.<br>IV. All translators are linguists.<br>Which conclusion(s) follow?",
+    "options": [
+      { "text": "Only II" },
+      { "text": "Only II and III" },
+      { "text": "Only I and II" },
+      { "text": "All follow" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "<br><b>Statements:</b><br>Should governments completely ban the use of plastic packaging?<br><b>Amelia’s Argument:</b> Yes. Plastic severely harms the environment.<br><b>Henry’s Argument:</b> No. Many alternatives are expensive and not easily available.<br><b>Grace’s Argument:</b> No. Recycling systems should be improved instead of banning plastic.",
+    "options": [
+      { "text": "Only Amelia’s argument is strong" },
+      { "text": "Only Henry’s argument is strong" },
+      { "text": "Only Grace’s argument is strong" },
+      { "text": "Only Henry’s and Grace’s arguments are strong" },
+      { "text": "All arguments are strong" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 26,
+    "question": "In a certain code, HORSE is written as DRQNG.<br>How is BIRD written in that code?",
+    "options": [
+      { "text": "CQHB" },
+      { "text": "CQHA" },
+      { "text": "CQHC" },
+      { "text": "BQHC" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": "Select the correct combination of signs to balance the equation:<br>24 ★ 34 ★ 2 ★ 5 ★ 12",
+    "options": [
+      { "text": "+ ÷ × =" },
+      { "text": "= ÷ + −" },
+      { "text": "= ÷ − +" },
+      { "text": "+ ÷ = ×" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 28,
+    "question": "<br><b>Statements:</b><br>Some cars are electric vehicles.<br>All electric vehicles are eco-friendly.<br><b>Conclusions:</b>I. Some cars are eco-friendly.<br>II. Some eco-friendly items are electric vehicles.<br>III. All cars are eco-friendly.<br>IV. All eco-friendly items are cars.<br>Which conclusion(s) follow?",
+    "options": [
+      { "text": "Only I" },
+      { "text": "Only II" },
+      { "text": "Only I and II" },
+      { "text": "All follow" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 29,
+    "question": "Select the correct combination of mathematical signs:<br>(8 ★ 7 ★ 6) ★ 5 ★ 10",
+    "options": [
+      { "text": "× − ÷ =" },
+      { "text": "− × ÷ +" },
+      { "text": "+ − ÷ ×" },
+      { "text": "× + = ÷" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 30,
+    "question": "<br><b>Statement:</b><br>Should online education completely replace classroom teaching?<br><b>Ethan’s Argument:</b> Yes. Online learning is flexible and cost-effective.<br><b>Isabella’s Argument:</b> No. Classroom interaction is essential for overall personality development.",
+    "options": [
+      { "text": "Only Ethan’s argument is strong" },
+      { "text": "Only Isabella’s argument is strong" },
+      { "text": "Both arguments are strong" },
+      { "text": "Neither argument is strong" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
